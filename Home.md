@@ -10,7 +10,7 @@
 - Add/remove/edit light sources
 - Paint walls
 
-## Floor plan exclusives
+### Floor plan exclusives
 - Add/remove/edit walls
 - Import floor plan image
   * Import from local file
