@@ -1,4 +1,3 @@
 **Features breakdown**
-* a
-* a
-* a
+* front end
+a
