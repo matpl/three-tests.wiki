@@ -13,6 +13,7 @@
 ## Floor plan exclusives
 - Add/remove/edit walls
 - Import floor plan image
+-- what
 
 
 Next : stairs, multi levels, rounded walls
