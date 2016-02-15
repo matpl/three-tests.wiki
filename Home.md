@@ -3,11 +3,13 @@
 - Contextual properties for editing
 - Seamless navigation between 2d and 3d views (allow two views at the same time?)
 - 2D floor plan and 3D viewer
+
 ## Must-haves
 - Add/remove/edit furniture
 - Add/remove/edit doors and windows
 - Add/remove/edit light sources
 - Paint walls
+
 ## Floor plan exclusives
 - Add/remove/edit walls
 - Import floor plan image
