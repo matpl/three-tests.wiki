@@ -13,8 +13,8 @@
 ## Floor plan exclusives
 - Add/remove/edit walls
 - Import floor plan image
-  * aa
-  * aa
+  * Import from local file
+  * Choose scale
 
 
 Next : stairs, multi levels, rounded walls
