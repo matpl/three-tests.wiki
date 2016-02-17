@@ -20,6 +20,7 @@
 Next : stairs, multi levels, rounded walls
 
 
-Required installation:
+Required installation: (maybe just the first + es2015 or something)
+npm install --save react react-dom babelify babel-preset-react
 npm install --save-dev babelify
 npm install --save-dev babel-preset-es2015 babel-preset-react
